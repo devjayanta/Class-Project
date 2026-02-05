@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Class Project</title>
+</head>
+
+<body>
+    <div>
+
+        <div style="border: 1px solid black; width:250px; margin:auto; padding:5px">
+            <h4 style="text-align: center;">Login Form</h4>
+            <form method="POST">
+                {% csrf_token %}
+                <label>Username:</label>
+                <input type="text" name="username" /> <br /><br />
+
+                <label>password:</label>
+                <input type="password" name="password" /><br /><br />
+                {% if error %}
+                <p style="color: red;">{{error}}</p>
+                {% endif %}
+
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

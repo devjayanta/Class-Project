@@ -1,0 +1,6 @@
+<h2>Dashboard Page</h2>
+{% if request.session.get('user_id') %}
+<a href="{% url 'logout' %}">
+    <button>Logout</button>
+</a>
+{% endif %}
